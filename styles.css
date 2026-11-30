@@ -1,0 +1,34 @@
+:root{--ivory:#F6F1E9;--esp:#49372F;--bur:#8D535A;--rose:#D9B8B1;--char:#292725;--serif:'Cormorant Garamond',serif;--sans:'DM Sans',sans-serif;--hand:'Caveat',cursive}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory) radial-gradient(rgba(73,55,47,.07) 1px,transparent 1.2px) 0 0/6px 6px;color:var(--char);font:400 17px/1.6 var(--sans)}
+.shell{max-width:30rem;margin:0 auto;padding:max(1.25rem,env(safe-area-inset-top)) 1.25rem max(2rem,env(safe-area-inset-bottom))}
+.stamp{font:700 .8rem var(--sans);color:var(--bur);border:1px solid var(--bur);display:inline-block;padding:.15rem .6rem;transform:rotate(-2deg);margin-bottom:1rem}
+h1{font:700 2.6rem/1.05 var(--serif);color:var(--esp);margin:.2rem 0 .4rem}.shout{font-size:2.1rem;transform:rotate(-1deg)}
+h2{font:italic 500 1.6rem/1.2 var(--serif);color:var(--bur);margin:.2rem 0 1rem}
+.hand{font:700 1.4rem/1.2 var(--hand);color:var(--bur)}.lead{font-size:1.05rem}
+.page{padding-bottom:1rem}.fade{animation:in .35s ease-out}@keyframes in{from{opacity:0}to{opacity:1}}
+.polaroid{background:#fff;border:1px solid var(--rose);padding:.75rem .75rem .4rem;margin:1rem 0 1.5rem -.3rem;width:78%;transform:rotate(-2.5deg);box-shadow:3px 4px 0 var(--rose)}
+.polaroid figcaption{text-align:center}.cup{width:100%;display:block;background:#F6F1E9}
+.btnrow{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.2rem 0;align-items:center}
+.btn{font:700 .95rem var(--sans);min-height:48px;padding:.7rem 1.2rem;border:1.5px solid var(--esp);background:none;color:var(--esp);cursor:pointer;touch-action:manipulation;transition:background .2s}
+.btn.primary{background:var(--bur);border-color:var(--bur);color:var(--ivory)}.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn.ghost:hover{background:var(--rose)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--bur);outline-offset:2px}
+.link{background:none;border:0;color:var(--bur);text-decoration:underline;font:inherit;min-height:44px;cursor:pointer;padding:0}
+.tease{border-left:3px solid var(--rose);padding-left:.8rem}.compliment{margin-top:2rem;border-top:1px dashed var(--rose);padding-top:1rem}
+.menu{display:grid;gap:.6rem}.item{display:flex;align-items:baseline;gap:.4rem;width:100%;text-align:left;border:1px solid var(--esp);background:rgba(255,255,255,.4);padding:.8rem;font:inherit;cursor:pointer;flex-wrap:wrap;color:var(--char)}
+.item .name{font:700 1.25rem var(--serif);color:var(--esp)}.item .desc{font-size:.85rem;flex-basis:100%}.item .dots{flex:1;border-bottom:1px dotted var(--esp);min-width:1rem}
+.item.on{background:var(--rose);box-shadow:inset 4px 0 0 var(--bur)}
+.field{display:block;margin:1rem 0;font-weight:500}.field input,.field textarea{display:block;width:100%;margin-top:.3rem;padding:.7rem;font:16px var(--sans);border:1px solid var(--esp);background:#fff;color:var(--char);border-radius:0}
+.err{color:#8a2a35;font-weight:500}.fine{font-size:.85rem;color:var(--esp)}
+.cal{border:1px solid var(--esp);padding:.6rem;background:rgba(255,255,255,.5)}.calhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:.4rem}
+.calhead button{width:44px;height:44px;border:1px solid var(--esp);background:none;font-size:1.4rem;cursor:pointer;color:var(--esp)}.calhead button:disabled{opacity:.3}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}.dow{font-size:.8rem;color:var(--bur)}
+.day{min-height:44px;border:0;background:none;font:inherit;cursor:pointer;color:var(--char)}.day:disabled{color:#a79d95;text-decoration:line-through;cursor:not-allowed}
+.day.on{background:var(--bur);color:var(--ivory);border-radius:50%}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.chip{min-height:44px;padding:0 1rem;border:1px solid var(--esp);background:none;font:inherit;cursor:pointer;color:var(--char)}.chip.on{background:var(--esp);color:var(--ivory)}
+.receipt{background:#fff;border:1px solid var(--rose);padding:1rem;margin:1rem 0;display:grid;grid-template-columns:5rem 1fr;gap:.4rem .8rem}
+.receipt dt{font-weight:700;color:var(--bur)}.receipt dd{margin:0;overflow-wrap:anywhere}
+.paper{background:#fff;border:1px solid var(--rose);padding:1.2rem;font:500 1.2rem/1.6 var(--serif);transform:rotate(.6deg);box-shadow:3px 4px 0 var(--rose)}
+.sent{color:var(--bur);font-weight:700}.sign{text-align:right}.list{list-style:none;padding:0}.list li{margin-bottom:.5rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
